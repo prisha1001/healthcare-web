@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services - CareConnect Clinic</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="logo">CareConnect Clinic</div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="doctors.html">Doctors</a></li>
+          <li><a href="appointments.html">Appointments</a></li>
+          <li><a href="bookings.html">Bookings</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="login.html">Login</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <h1 style="text-align: center; margin: 3rem 0 2rem; color: #007bff;">Our Services</h1>
+    <p style="text-align: center; font-size: 1.2rem; margin-bottom: 3rem;">
+      Comprehensive healthcare services under one roof.
+    </p>
+    <div class="card-grid">
+      <div class="card">
+        <i class="fas fa-stethoscope fa-3x" style="color: #007bff;"></i>
+        <h3>General Checkup</h3>
+        <p>Complete physical examinations and preventive screenings.</p>
+      </div>
+      <div class="card">
+        <i class="fas fa-heartbeat fa-3x" style="color: #007bff;"></i>
+        <h3>Emergency Care</h3>
+        <p>24/7 emergency services with rapid response.</p>
+      </div>
+      <div class="card">
+        <i class="fas fa-vial fa-3x" style="color: #007bff;"></i>
+        <h3>Lab Diagnostics</h3>
+        <p>Blood tests, imaging, and pathology services.</p>
+      </div>
+      <div class="card">
+        <i class="fas fa-lungs fa-3x" style="color: #007bff;"></i>
+        <h3>Respiratory Care</h3>
+        <p>Treatment for asthma, COPD, and lung conditions.</p>
+      </div>
+      <div class="card">
+        <i class="fas fa-pills fa-3x" style="color: #007bff;"></i>
+        <h3>Chronic Disease Management</h3>
+        <p>Diabetes, hypertension, and heart disease management.</p>
+      </div>
+      <div class="card">
+        <i class="fas fa-child fa-3x" style="color: #007bff;"></i>
+        <h3>Pediatrics</h3>
+        <p>Child healthcare from newborn to adolescent.</p>
+      </div>
+    </div>
+    <!-- FAQ Accordion -->
+    <section style="margin: 4rem 0;">
+      <h2 style="text-align: center; margin-bottom: 2rem;">Frequently Asked Questions</h2>
+      <div class="card">
+        <h4 style="cursor: pointer; margin-bottom: 1rem;">What should I bring to my appointment?</h4>
+        <p style="display: none; margin-bottom: 1rem;">ID, insurance card, list of current medications, and medical history.</p>
+        <button onclick="this.parentElement.querySelector('p').style.display = this.parentElement.querySelector('p').style.display === 'block' ? 'none' : 'block'; this.textContent = this.textContent === 'Show' ? 'Hide' : 'Show'; " style="background: #007bff; color: white; border: none; padding: 0.5rem 1rem; border-radius: 5px;">Show</button>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="container">
+      <p>&copy; 2024 CareConnect Clinic. All rights reserved. | <a href="#" style="color: #ccc;">Privacy Policy</a></p>
+      <div>
+        <a href="#" style="color: white; margin: 0 1rem;"><i class="fab fa-facebook fa-lg"></i></a>
+        <a href="#" style="color: white; margin: 0 1rem;"><i class="fab fa-twitter fa-lg"></i></a>
+        <a href="#" style="color: white; margin: 0 1rem;"><i class="fab fa-instagram fa-lg"></i></a>
+      </div>
+    </div>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

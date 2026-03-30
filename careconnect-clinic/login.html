@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - CareConnect Clinic</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="logo">CareConnect Clinic</div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="doctors.html">Doctors</a></li>
+          <li><a href="appointments.html">Appointments</a></li>
+          <li><a href="bookings.html">Bookings</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="login.html">Login</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <h1 style="text-align: center; margin: 3rem 0 2rem; color: #007bff;">Login</h1>
+    <form id="loginForm" style="max-width: 500px; margin: 0 auto;">
+      <p style="text-align: center; font-size: 0.9rem; color: #666;">Demo: patient@test.com/pass123, doctor@test.com/pass456, admin@test.com/pass789</p>
+      <div class="login-tabs">
+        <button type="button" class="tab-btn active" data-tab="#patient-login">Patient</button>
+        <button type="button" class="tab-btn" data-tab="#doctor-login">Doctor</button>
+        <button type="button" class="tab-btn" data-tab="#admin-login">Admin</button>
+      </div>
+      <div id="patient-login" class="tab-content active">
+        <input type="email" placeholder="Patient Email" required>
+        <input type="password" placeholder="Password" required>
+        <button type="submit" class="btn" style="width: 100%;">Patient Login</button>
+      </div>
+      <div id="doctor-login" class="tab-content">
+        <input type="email" placeholder="Doctor Email" required>
+        <input type="password" placeholder="Password" required>
+        <button type="submit" class="btn" style="width: 100%;">Doctor Login</button>
+      </div>
+      <div id="admin-login" class="tab-content">
+        <input type="email" placeholder="Admin Email" required>
+        <input type="password" placeholder="Password" required>
+        <button type="submit" class="btn" style="width: 100%;">Admin Login</button>
+      </div>
+      <div style="margin-top: 1rem;">
+        <p id="login-status"></p>
+      </div>
+    </form>
+  </main>
+  <footer>
+    <div class="container">
+      <p>&copy; 2024 CareConnect Clinic. All rights reserved.</p>
+    </div>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

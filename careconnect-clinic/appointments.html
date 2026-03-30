@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Appointments - CareConnect Clinic</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="logo">CareConnect Clinic</div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="doctors.html">Doctors</a></li>
+          <li><a href="appointments.html">Appointments</a></li>
+          <li><a href="bookings.html">Bookings</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="login.html">Login</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <div class="container">
+      <h1 style="text-align: center; margin: 3rem 0 2rem; color: #007bff;">Book Appointment</h1>
+      <form id="appointmentForm">
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email" required>
+        <input type="tel" placeholder="Phone Number" required>
+        <input type="date" min="$(new Date().toISOString().split('T')[0])" required>
+        <select required>
+          <option value="">Preferred Time Slot</option>
+          <option>9:00 AM - 10:00 AM</option>
+          <option>10:00 AM - 11:00 AM</option>
+          <option>11:00 AM - 12:00 PM</option>
+          <option>2:00 PM - 3:00 PM</option>
+          <option>3:00 PM - 4:00 PM</option>
+          <option>4:00 PM - 5:00 PM</option>
+        </select>
+        <select required>
+          <option value="">Select Doctor</option>
+          <option>Dr. John Smith - General Physician</option>
+          <option>Dr. Emily Johnson - Cardiologist</option>
+          <option>Dr. Michael Brown - Pediatrician</option>
+          <option>Dr. Sarah Davis - Dermatologist</option>
+          <option>Dr. David Wilson - Orthopedist</option>
+          <option>Dr. Lisa Taylor - Gynecologist</option>
+        </select>
+        <textarea placeholder="Additional Notes (optional)" rows="4"></textarea>
+        <button type="submit" class="btn" style="width: 100%; font-size: 1.2rem;">Book Now</button>
+      </form>
+    </div>
+  </main>
+  <footer>
+    <div class="container">
+      <p>&copy; 2024 CareConnect Clinic. All rights reserved. | <a href="#" style="color: #ccc;">Privacy Policy</a></p>
+      <div>
+        <a href="#" style="color: white; margin: 0 1rem;"><i class="fab fa-facebook fa-lg"></i></a>
+        <a href="#" style="color: white; margin: 0 1rem;"><i class="fab fa-twitter fa-lg"></i></a>
+        <a href="#" style="color: white; margin: 0 1rem;"><i class="fab fa-instagram fa-lg"></i></a>
+      </div>
+    </div>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
